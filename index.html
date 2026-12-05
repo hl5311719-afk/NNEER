@@ -382,7 +382,7 @@
                     <label id="loginIdLabel">Student ID Number</label>
                     <div class="input-wrapper-en">
                         <i class="fa-solid fa-id-card"></i>
-                        <input type="text" id="loginIdInput" placeholder="e.g. 20261001" required autocomplete="off">
+                        <input type="text" id="loginIdInput" placeholder=" " required autocomplete="off">
                     </div>
                 </div>
 
@@ -390,7 +390,7 @@
                     <label>Account Password</label>
                     <div class="input-wrapper-en">
                         <i class="fa-solid fa-lock"></i>
-                        <input type="password" id="loginPassInput" placeholder="••••••••" required>
+                        <input type="password" id="loginPassInput" placeholder=" " required>
                     </div>
                 </div>
 
@@ -954,10 +954,10 @@
 
             if (role === 'student') {
                 labelId.textContent = 'Student ID Number';
-                inputId.placeholder = 'e.g. 20261001';
+                inputId.placeholder = ' ';
             } else {
                 labelId.textContent = 'Admin / Doctor ID';
-                inputId.placeholder = 'e.g. ADMIN';
+                inputId.placeholder = ' ';
             }
         }
 
